@@ -773,16 +773,16 @@
 
 <figure>
   <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/Garcia-card.png" alt="Photo from Matthew Garcia's presentation at HTCondor Week 2022." />
-  <figcaption class="figure-caption">Photo from Matthew Garcia's presentation at <a href="https://agenda.hep.wisc.edu/event/1733/timetable/?view=standard">HTCondor Week 2022.</a><br /></figcaption>
+  <figcaption style="font-size: 0.875em; color: #6c757d;">Photo from Matthew Garcia's presentation at <a href="https://agenda.hep.wisc.edu/event/1733/timetable/?view=standard">HTCondor Week 2022.</a><br /></figcaption>
 </figure>
 
 <p>Spruce budworms are small, caterpillar-like insects that enjoy munching on balsam fir and spruce trees. What the budworms lack in size, they make up for in total forest devastation;  within five to six years, the budworm kills the tree entirely. An example of this can be seen in the image above from eastern Canada, with the brown trees being “pretty much dead.”</p>
 
 <p><a href="http://matthewgarcia.tech/">Matthew Garcia</a>, a Postdoctoral Research Associate in the Department of Forest &amp; Wildlife Ecology at the University of Wisconsin–Madison, examined the flight behavior of these budworm moths. He aims to determine where the budworms disperse to stop them from causing these mass tree deaths. His research combines high throughput computing (HTC) and high-performance computing (HPC) applications.</p>
 
-<figure class="figure float-end" style="margin-left: 1em; width: 230px;">
-  <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/Garcia-cycle.png" class="figure-img img-fluid rounded" alt="Biological process of budworm moths" width="250px" />
-  <figcaption class="figure-caption">Biological process of budworm moths<br /></figcaption>
+<figure style="float: right; margin: 0 0 1rem 1em; width: 230px;">
+  <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/Garcia-cycle.png" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Biological process of budworm moths" width="250px" />
+  <figcaption style="font-size: 0.875em; color: #6c757d;">Biological process of budworm moths<br /></figcaption>
 </figure>
 
 <p>Garcia’s project takes a closer look at the biological process of the species. He’s looking at the dispersal of adult spruce budworm moths in the summertime, as this is a process least understood by researchers in the field.</p>
@@ -797,9 +797,9 @@
 
 <p>For the flight modeling workflow, Garcia runs a pre-processing step using HTC to determine the pool of available moths for the flight simulations; each simulation randomly selects a thousand moths out of the pool. He then uses the post-processed temperature and wind fields from the WRF model output to tell the moths when to fly and where to go in the flight model. Garcia runs ensembles of flight simulations to obtain a good sample of the moth population available on a given night. These simulations then run sequentially over the nights in the seasons when moths are emerging, flying, and laying eggs just about everywhere they land.</p>
 
-<figure class="figure float-end" style="margin-right: 1em; width: 180px;">
-  <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/Garcia-workflow.png" class="figure-img img-fluid rounded" alt="Garcia's workflow" width="150px" />
-  <figcaption class="figure-caption">Garcia's workflow<br /></figcaption>
+<figure style="float: right; margin: 0 1em 1rem 0; width: 180px;">
+  <img src="https://raw.githubusercontent.com/CHTC/Articles/main/images/Garcia-workflow.png" style="margin-bottom: 0.5rem; max-width: 100%; height: auto; border-radius: 0.25rem;" alt="Garcia's workflow" width="150px" />
+  <figcaption style="font-size: 0.875em; color: #6c757d;">Garcia's workflow<br /></figcaption>
 </figure>
 
 <p>“HTCondor developers have been immensely helpful in making sure that I can fit the HPC component into the middle of this larger DAGMan process,” Garcia notes. He uses DAGMan workflow scripts from HTCondor to organize his workflows with mixed submission protocols.</p>
