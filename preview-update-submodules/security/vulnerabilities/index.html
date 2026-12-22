@@ -573,6 +573,28 @@
                     <div class="my-2">
                         
 
+<a class="text-decoration-none d-block hover-border rounded h-100" href="/web-preview/preview-update-submodules/featured-users/2026-12-22-rubin-observatory-and-htcondor.html">
+
+
+    <div class="card border-0 ">
+        <div class="p-2 d-flex flex-column">
+            <h6 class="text-decoration-none mb-1">
+                Rubin Observatory and HTCondor: Processing the Southern Sky
+            </h6>
+            <div>
+                <span class="text-muted text-decoration-none">December 22, 2026</span>
+            </div>
+        </div>
+    </div>
+
+
+</a>
+
+                    </div>
+                    
+                    <div class="my-2">
+                        
+
 <a class="text-decoration-none d-block hover-border rounded h-100" href="/web-preview/preview-update-submodules/featured-users/2026-10-23-neutron-stars-and-computing-challenges.html">
 
 
@@ -627,28 +649,6 @@
             </h6>
             <div>
                 <span class="text-muted text-decoration-none">July 23, 2026</span>
-            </div>
-        </div>
-    </div>
-
-
-</a>
-
-                    </div>
-                    
-                    <div class="my-2">
-                        
-
-<a class="text-decoration-none d-block hover-border rounded h-100" href="/web-preview/preview-update-submodules/featured-users/2026-06-30-david-swanson-awardee-saloni-bhogale-presents-at-htc-week-2026.html">
-
-
-    <div class="card border-0 ">
-        <div class="p-2 d-flex flex-column">
-            <h6 class="text-decoration-none mb-1">
-                David Swanson Awardee Saloni Bhogale Presents at HTC Week 2026
-            </h6>
-            <div>
-                <span class="text-muted text-decoration-none">June 30, 2026</span>
             </div>
         </div>
     </div>
@@ -745,6 +745,68 @@
 <dl>
 
 
+    
+
+    
+        <dt><a href="/web-preview/preview-update-submodules/security/vulnerabilities/HTCONDOR-2026-0008.html">HTCONDOR-2026-0008</a></dt>
+        <dd>
+            A user who has WRITE authorization to an Access Point (i.e. is allowed
+to place jobs) can cause HTCondor to chown any directory on an
+Execution Point where the user's job runs to the user's account.
+
+        </dd>
+    
+
+    
+        <dt><a href="/web-preview/preview-update-submodules/security/vulnerabilities/HTCONDOR-2026-0007.html">HTCONDOR-2026-0007</a></dt>
+        <dd>
+            A user who has WRITE authorization to an Access Point (i.e. is allowed
+to place jobs) can cause HTCondor to write a file with the user's
+contents as any other non-root user anywhere on the AP filesystem.
+
+        </dd>
+    
+
+    
+        <dt><a href="/web-preview/preview-update-submodules/security/vulnerabilities/HTCONDOR-2026-0006.html">HTCONDOR-2026-0006</a></dt>
+        <dd>
+            A user who has WRITE authorization to an Access Point (i.e. is allowed
+to place jobs) can cause HTCondor to delete any file on the Access Point
+as user 'condor'.
+
+        </dd>
+    
+
+    
+        <dt><a href="/web-preview/preview-update-submodules/security/vulnerabilities/HTCONDOR-2026-0005.html">HTCONDOR-2026-0005</a></dt>
+        <dd>
+            A user who has WRITE authorization to an Access Point (i.e. is allowed
+to place jobs) can impersonate the 'condor' user to daemons of that
+Access Point.
+This can allow the user to issue ADMINISTRATOR-level commands, edit any
+attribute in any job ClassAd, and potentially enable the impersonation
+of other user accounts on the AP.
+
+        </dd>
+    
+
+    
+        <dt><a href="/web-preview/preview-update-submodules/security/vulnerabilities/HTCONDOR-2026-0004.html">HTCONDOR-2026-0004</a></dt>
+        <dd>
+            A user can craft an IDToken for any identity, which all HTCondor daemons
+will accept as valid.
+
+        </dd>
+    
+
+    
+        <dt><a href="/web-preview/preview-update-submodules/security/vulnerabilities/HTCONDOR-2026-0003.html">HTCONDOR-2026-0003</a></dt>
+        <dd>
+            An attacker who can observe the network traffic of a client using
+Kerberos to authenticate to an HTCondor daemon can impersonate that
+client to the same daemon.
+
+        </dd>
     
 
     
